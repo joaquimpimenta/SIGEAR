@@ -9,7 +9,7 @@ import java.math.BigInteger;
 import java.util.List;
 
 @Repository
-public interface FuncionarioRepository extends JpaRepository<Funcionario, BigInteger> {
+public interface FuncionarioRepository extends JpaRepository<Funcionario, Long> {
 
     List<Funcionario> findByAtivoTrueOrderByNomeAsc();
 
@@ -17,7 +17,7 @@ public interface FuncionarioRepository extends JpaRepository<Funcionario, BigInt
 
     boolean existsByEmailIgnoreCase(String email);
 
-    boolean existsByEmailIgnoreCaseAndIdNot(String email, BigInteger id);
+    boolean existsByEmailIgnoreCaseAndIdNot(String email, Long id);
 
     boolean existsBySetorAndAtivoTrue(Setor setor);
 

@@ -1,6 +1,7 @@
 package com.api.atas_reuniao.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.*;
@@ -20,7 +21,7 @@ public class ParticipanteExterno {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private BigInteger id;
+    private Long id;
 
     @NotBlank
     @Size(max = 250)
@@ -28,16 +29,13 @@ public class ParticipanteExterno {
     private String nome;
 
     @NotBlank
+    @Email
     @Size(max = 150)
     @Column(unique = true, length = 150, nullable = false)
     private String email;
 
-    @NotBlank
     @Size(max = 250)
-    @Column(unique = true, length = 250)
+    @Column(length = 250)
     private String empresa;
-
-    @ManyToMany(mappedBy = "participante_externo")
-    private Set<Ata> atas = new HashSet<>();
 
 }

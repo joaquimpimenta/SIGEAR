@@ -18,18 +18,20 @@ public class Setor {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private BigInteger id;
+    private Long id;
 
     @NotBlank
     @Size(max = 10)
-    @Column(name = "sigla", length = 10, nullable = false)
+    @Column(name = "sigla", length = 10, nullable = false, unique = true)
     private String sigla;
 
     @NotBlank
-    @Size(max = 10)
+    @Size(max = 100)
     @Column(name = "nome", length = 250, nullable = false)
     private String nome;
 
+    // colocamos .Default para o valor não ser null
+    @Builder.Default
     @Column(nullable = false)
     private boolean ativo = true;
 }

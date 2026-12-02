@@ -11,7 +11,10 @@ import java.util.List;
 public class SetorMapper {
 
     public Setor toEntity(SetorRequest setorRequest){
-        return Setor.builder().sigla(setorRequest.sigla()).nome(setorRequest.nome()).build();
+        return Setor.builder()
+                .sigla(setorRequest.sigla())
+                .nome(setorRequest.nome())
+                .build();
     }
 
     public SetorResponse toResponse(Setor setor){

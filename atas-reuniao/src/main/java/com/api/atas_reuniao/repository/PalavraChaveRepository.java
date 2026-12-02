@@ -6,6 +6,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import java.math.BigInteger;
 import java.util.Optional;
 
-public interface PalavraChaveRepository extends JpaRepository<PalavraChave, BigInteger> {
+public interface PalavraChaveRepository extends JpaRepository<PalavraChave, Long> {
     Optional<PalavraChave> findByTextoIgnoreCase(String texto);
 }

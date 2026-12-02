@@ -18,10 +18,10 @@ public class PalavraChave {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private BigInteger id;
+    private Long id;
 
     @NotBlank
-    @Size(max = 250)
-    @Column(length = 250, nullable = false)
+    @Size(max = 50)
+    @Column(length = 50, nullable = false, unique = true)
     private String texto;
 }

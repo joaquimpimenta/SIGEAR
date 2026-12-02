@@ -7,7 +7,7 @@ import java.math.BigInteger;
 import java.util.List;
 import java.util.Optional;
 
-public interface ParticipanteExternoRepository extends JpaRepository<ParticipanteExterno, BigInteger> {
+public interface ParticipanteExternoRepository extends JpaRepository<ParticipanteExterno, Long> {
 
     List<ParticipanteExterno> findByEmpresaOrderByNomeAsc(String empresa);
 

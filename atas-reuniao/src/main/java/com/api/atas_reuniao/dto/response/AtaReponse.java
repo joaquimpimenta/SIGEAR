@@ -8,7 +8,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 public record AtaReponse(
-        BigInteger id,
+        Long id,
         String titulo,
         LocalDateTime dataEmissao,
         LocalDateTime inicio,
@@ -23,5 +23,6 @@ public record AtaReponse(
         LocalDateTime dataPublicacao,
         List<String> palavrasChave,
         List<String> participantesInternos,
-        List<String> participantesExternos
+        List<String> participantesExternos,
+        long totalSugestoes
 ) {}

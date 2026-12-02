@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/atas-reuniao.iml" filepath="$PROJECT_DIR$/.idea/atas-reuniao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/atas-reuniao/atas-reuniao.iml" filepath="$PROJECT_DIR$/atas-reuniao/atas-reuniao.iml" />
     </modules>
   </component>
 </project>

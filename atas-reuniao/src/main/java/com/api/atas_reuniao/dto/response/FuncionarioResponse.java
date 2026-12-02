@@ -1,13 +1,10 @@
 package com.api.atas_reuniao.dto.response;
 
-import com.api.atas_reuniao.entity.Setor;
-
-import java.math.BigInteger;
-
+// no String setor devolve apenas a sigla e nunca a entidade inteira
 public record FuncionarioResponse(
-        BigInteger id,
+        Long id,
         String nome,
         String email,
-        Setor setor,
+        String setor,
         boolean ativo
 ) {}
