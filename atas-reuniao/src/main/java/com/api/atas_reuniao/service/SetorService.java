@@ -12,6 +12,8 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 
 // serve para gerenciar transações de banco de dados de forma automática
+
+
 // falta fazer as validações
 
 @Service
